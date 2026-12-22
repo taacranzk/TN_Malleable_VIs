@@ -14,3 +14,4 @@ Malleable VI
 - Get Tail of 1D Array：1次元配列から後ろn個だけを出力します。
 - Random Number：乱数を発生させます。出力する型をType入力で指定できます。アルゴリズムは既存のPolymorphic VIのコピーペーストです。
 - Set Named Number Default if Invalid：Named Number(列挙体やテキストリング)制御器の現在値が無効の値なら入力したデフォルト値に変更します。デフォルト値の無効確認は行いません。
+- String Count：文字列の文字数を出力します。UTF-8とSystem Encodingの両方に対応。System Encodingの場合は日本語+英数が前提。
