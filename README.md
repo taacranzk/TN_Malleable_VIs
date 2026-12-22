@@ -1,4 +1,4 @@
-# My_Malleable_VIs
+# TN_Malleable_VIs
 Malleable VI
 
 自分用にある程度汎用性のあるMalleable VI(順応性VI)をライブラリにしました。
