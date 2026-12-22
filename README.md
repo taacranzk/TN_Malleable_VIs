@@ -13,6 +13,8 @@ Malleable VI
 - Generate Value Change Event at Current Value：現在の値のまま値変更イベントを発生させます。
 - Get Current Timestamp：最大3つの配線が全て入力されたときのタイムスタンプを取得します。
 - Get Tail of 1D Array：1次元配列から後ろn個だけを出力します。
+- Is Leap Year：入力した数値の年数またはタイムスタンプがうるう年か判定します。年数が負の場合は考慮していません(処理はするが合っているか不明)。
+- Is Prime：入力した整数が素数か判定します。そんなに早いアルゴリズムを使っているわけではないです。
 - Random Number：乱数を発生させます。出力する型をType入力で指定できます。アルゴリズムは既存のPolymorphic VIのコピーペーストです。
 - Set Named Number Default if Invalid：Named Number(列挙体やテキストリング)制御器の現在値が無効の値なら入力したデフォルト値に変更します。デフォルト値の無効確認は行いません。
 
