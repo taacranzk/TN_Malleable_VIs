@@ -17,4 +17,6 @@ Malleable VI
 - Is Prime：入力した整数が素数か判定します。そんなに早いアルゴリズムを使っているわけではないです。
 - Random Number：乱数を発生させます。出力する型をType入力で指定できます。アルゴリズムは既存のPolymorphic VIのコピーペーストです。
 - Set Named Number Default if Invalid：Named Number(列挙体やテキストリング)制御器の現在値が無効の値なら入力したデフォルト値に変更します。デフォルト値の無効確認は行いません。
+- To Hiragana：カタカナ(全角)をひらがなに変換します。半角カタカナは変換しません。
+- To Katakana：ひらがなをカタカナ(全角)に変換します。
 
